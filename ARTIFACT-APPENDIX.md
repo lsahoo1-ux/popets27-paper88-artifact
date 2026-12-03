@@ -28,7 +28,6 @@ The data comes from human participants, so we describe how it was protected:
 
 - **Ethics approval.** The study was approved by the research ethics committee of the authors' institution.
 - **Consent.** All participants gave informed consent in writing and confirmed it orally before recording began. Participation was voluntary and confidential, and participants could decline any question or withdraw at any time. Participants consented on the basis that their identities and property details would not be made public. Participants agreed to release of the anonymized responses.
-- **Compensation.** 
 - **What is released.** Participants appear only as H1 to H17 and G1 to G23. The matrix holds English translations of the answers. It contains no names, contact details, addresses, or property names; a few answers name the city of a stay. The spreadsheet metadata carries no author or participant names.
 - **What is not released.** Audio recordings and full transcripts are not released, because they cannot be de-identified. The protocol did not ask gender, so no gender data exists.
 - **Request to users.** Please do not try to re-identify participants or combine this data with other sources for that purpose (see `LICENSE-DATA.md`).
